@@ -65,6 +65,7 @@ add the variable **ARMGCC_DIR** to the **system variables** (not the user variab
 edit the **Path** variable
 
 ![](imags/edit_environment_variables_4.jpg)
+![](imags/edit_environment_variables_5.jpg)
 
 The above steps are explained in the video https://youtu.be/PxQw5_7yI8Q?t=302. Add the variables to the **System variables** not to the **User variables** as in the video.
 
@@ -76,19 +77,10 @@ Open a command prompt and check if the system can find the executables.
 ![](imags/check.jpg)
 
 
-# 6 Visual Studio Code
- 
-Download the editor https://code.visualstudio.com/ and install the **C/C++** extension as well as the **Cortex-Debug** extension.
-
-
-![](imags/vscode_extensions.jpg)
-
-
-
-
 # 7 clone the repository
 
 
+in the command prompt:
 
 `git clone https://github.com/benno90/EBiCS_Firmware.git`
 
@@ -96,7 +88,25 @@ Download the editor https://code.visualstudio.com/ and install the **C/C++** ext
 
 `git checkout benno_development`
 
-`make -f makefile_linux`
+`compile_windows.bat`
+
+`flash_windows.bat`
+
+
+
+
+
+# 6 Visual Studio Code
+ 
+Download the editor https://code.visualstudio.com/ and install the **C/C++** extension as well as the **Cortex-Debug** extension.
+
+![](imags/vscode_extensions.jpg)
+
+## 6b Debug
+
+
+![](imags/cortex_debug.jpg)
+
 
 
 
