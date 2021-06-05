@@ -77,7 +77,7 @@ Open a command prompt and check if the system can find the executables.
 ![](imags/check.jpg)
 
 
-# 7 clone the repository
+# 6 clone the repository
 
 
 in the command prompt:
@@ -96,7 +96,7 @@ in the command prompt:
 
 
 
-# 6 Visual Studio Code
+# 7 Visual Studio Code
  
 Download the editor https://code.visualstudio.com/ and install the **C/C++** extension as well as the **Cortex-Debug** extension.
 
